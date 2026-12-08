@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,25,30&height=180&section=header&text=Hi%20there,%20I'm%20Tsion%20Bantegize%20%F0%9F%91%8B&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,25,30&height=180&section=header&text=Hi%20there,%20I'm%20Tsion%20Bantegize%20%F0%9F%91%8B&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" />
 </div>
 
 <h3 align="center">Software Engineer | Full-Stack Web & Mobile Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Vue.js+%7C+Nuxt+3+%7C+React+%7C+Flutter+%7C+Spring+Boot;Building+Scalable+Web+%26+Mobile+Apps;Passionate+About+Fintech+%26+Offline-First+Solutions" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Vue.js+%7C+Nuxt+3+%7C+React+%7C+Flutter+%7C+Spring+Boot;Building+Scalable+Web+%26+Mobile+Apps;Passionate+About+Fintech+%26+Offline-First+Solutions" alt="Typing SVG">
 </p>
 
 ---
@@ -23,7 +23,7 @@
 ## 🚀 Featured Enterprise & Production Projects
 
 ### 🏢 IIMS — Incubation & Management Platform
-> **SaaS · Full-Stack · AI Integration**  
+> **SaaS · Full-Stack · AI Integration**  
 > Multi-tenant incubation platform designed for startup applications, mentoring workflows, progress tracking, analytics, and AI-powered guidance.
 
 ### 🏢 BDA ERP
@@ -74,7 +74,7 @@
 <div align="center">
 
   <img
-    src="https://streak-stats.demolab.com?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117&count_private=true"
     alt="GitHub Streak Stats"
   />
 
