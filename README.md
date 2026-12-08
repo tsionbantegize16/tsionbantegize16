@@ -74,7 +74,7 @@
 <div align="center">
 
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117&count_private=true"
+    src="https://streak-stats.demolab.com?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117&timezone=Africa%2FAddis_Ababa&count_private=true"
     alt="GitHub Streak Stats"
   />
 
