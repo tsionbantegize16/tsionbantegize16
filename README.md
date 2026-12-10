@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,25,30&height=180&section=header&text=Hi%20there,%20I'm%20Tsion%20Bantegize%20%F0%9F%91%8B&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" />
 </div>
@@ -6,6 +7,13 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Vue.js+%7C+Nuxt+3+%7C+React+%7C+Flutter+%7C+Spring+Boot;Building+Scalable+Web+%26+Mobile+Apps;Passionate+About+Fintech+%26+Offline-First+Solutions" alt="Typing SVG">
+</p>
+
+<p align="center">
+  <a href="https://github.com/tsionbantegize16">
+    <img src="https://komarev.com/ghpvc/?username=tsionbantegize16&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
+  <img src="https://img.shields.io/github/followers/tsionbantegize16?label=Followers&style=flat&color=blue" alt="Followers" />
 </p>
 
 ---
@@ -23,16 +31,21 @@
 ## 🚀 Featured Enterprise & Production Projects
 
 ### 🏢 IIMS — Incubation & Management Platform
-> **SaaS · Full-Stack · AI Integration**  
-> Multi-tenant incubation platform designed for startup applications, mentoring workflows, progress tracking, analytics, and AI-powered guidance.
+
+> **SaaS · Full-Stack · AI Integration**
+
+Multi-tenant incubation platform designed for startup applications, mentoring workflows, progress tracking, analytics, and AI-powered guidance.
 
 ### 🏢 BDA ERP
+
 > Enterprise-grade resource planning system engineered to optimize core corporate workflows, user rights management, work orders, customer relations, and contract lifecycles.
 
 ### 🏢 GATO ERP
+
 > Scalable enterprise resource planning solution focused on streamlining financial tracking, inventory management, and complex sales pipelines with high-performance UI integrations.
 
 ### ♻️ GreenLoop
+
 > Sustainable mobile recycling platform combining **Flutter** and Clean Architecture principles with AI-assisted object categorization to power environmental initiatives.
 
 ---
@@ -49,8 +62,6 @@
 
 ## 🛠️ Tech Stack & Ecosystem
 
-<br>
-
 <div align="center">
 
 | Category | Technologies & Tools |
@@ -62,25 +73,53 @@
 
 </div>
 
-<br>
-
 ---
 
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img
-    src="https://streak-stats.demolab.com?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117&timezone=Africa%2FAddis_Ababa&count_private=true"
-    alt="GitHub Streak Stats"
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=tsionbantegize16&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Statistics"
+  />
+
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tsionbantegize16&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
   />
 
 </div>
 
 ---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+  <img
+    src="https://streak-stats.demolab.com?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117&timezone=Africa%2FAddis_Ababa"
+    alt="GitHub Contribution Streak"
+  />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=tsionbantegize16&theme=tokyo-night&hide_border=true&area=true"
+    alt="GitHub Contribution Activity Graph"
+  />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
