@@ -6,78 +6,78 @@
 <h3 align="center">Software Engineer | Full-Stack Web & Mobile Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Vue.js+%7C+Nuxt+3+%7C+React+%7C+Flutter+%7C+Spring+Boot;Building+Scalable+Web+%26+Mobile+Apps;Passionate+About+Fintech+%26+Offline-First+Solutions" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Vue.js+%7C+Nuxt+3+%7C+React+%7C+Flutter+%7C+Spring+Boot;Building+Scalable+Web+%26+Mobile+Apps;Passionate+About+Fintech+%26+Offline-First+Solutions" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 🧭 About Me
 
-> Holding a B.Sc. in Software Engineering from Bahir Dar University, I specialize in building robust web platforms and cross-platform mobile applications. I enjoy translating complex business requirements into scalable, user-friendly digital solutions.
+> **Holding a B.Sc. in Software Engineering from Bahir Dar University, I specialize in engineering robust web platforms and cross-platform mobile apps. I focus on translating complex business logic into seamless digital experiences with clean architecture and high scalability.**
 
-- 🔭 **Current Focus:** Full-stack web and mobile application development.
-- 🌱 **Engineering Philosophy:** Clean architecture, maintainable code, performance, and user experience.
-- 💡 **Interests:** Fintech, offline-first applications, and inclusive digital solutions.
+- 🔭 **Current Focus:** Crafting high-performance full-stack web and mobile applications.
+- 🌱 **Engineering Philosophy:** Writing clean, maintainable code with a heavy emphasis on UX, reliability, and backend performance.
+- 💡 **Special Interest:** Developing inclusive, offline-first digital solutions and alternative access channels (USSD/IVR) for low-connectivity environments.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Enterprise & Production Projects
 
 ### 🏢 IIMS — Incubation & Management Platform
 
-**SaaS · Full-Stack · AI Integration**
-
-A multi-tenant platform for startup applications, mentorship, progress tracking, analytics, and AI-powered guidance.
+> **SaaS · Full-Stack · AI Integration**  
+> Multi-tenant incubation platform designed for startup applications, mentoring workflows, progress tracking, analytics, and AI-powered guidance.
 
 ### 🏢 BDA ERP
 
-An enterprise resource planning system for managing corporate workflows, user permissions, work orders, customer relationships, and contracts.
+> Enterprise-grade resource planning system engineered to optimize core corporate workflows, user rights management, work orders, customer relations, and contract lifecycles.
 
 ### 🏢 GATO ERP
 
-A scalable ERP solution focused on financial tracking, inventory management, and sales operations.
+> Scalable enterprise resource planning solution focused on streamlining financial tracking, inventory management, and complex sales pipelines with high-performance UI integrations.
 
 ### ♻️ GreenLoop
 
-A Flutter-based recycling platform combining Clean Architecture and AI-assisted object categorization to support sustainable environmental initiatives.
+> Sustainable mobile recycling platform combining **Flutter** and Clean Architecture principles with AI-assisted object categorization to power environmental initiatives.
 
 ---
 
 ## 🌍 Other Works & Initiatives
 
-- 🌐 **IPv6 Ethiopia:** Contributed to IPv6 testing, deployment tracking, and technical documentation.
-- 🛡️ **Secure AI in Africa (SAI²):** Contributed to AI security awareness and technical capacity building.
-- 🔒 **ETNERD Security Solutions:** Contributed to cybersecurity services and technical initiatives.
-- ⚡ **ETWiC:** Participated in community-driven engineering initiatives.
-- 💻 **Modern Web Solutions:** Developed web applications, dashboards, and admin panels using React and Supabase.
+- 🌐 **Modern Web Solutions & Control Centers:** Architected production-ready web apps and interactive admin panels utilizing React and Supabase, integrating robust role-based access control, real-time data sync, and optimized search engine indexing.
+- 🌐 **IPv6 Ethiopia:** Spearheaded local testing protocols, deployment metrics tracking, and technical knowledge bases to accelerate IPv6 transition in Ethiopia.
+- 🛡️ **Secure AI in Africa (SAI²):** Promoted continental AI security awareness, engineered adversarial defense strategies, and drove localized technical capacity building.
+- 🔒 **ETNERD Security Solutions:** Delivered targeted cybersecurity services, secure advisory frameworks, and deep-dive technical insights.
+- ⚡ **ETWiC:** Contributed to community-driven engineering initiatives and collaborative technical ecosystems.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Ecosystem
+
+<br>
 
 <div align="center">
 
-| Category | Technologies |
+| Category | Technologies & Tools |
 | :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,tailwind,figma" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,ts,js" /> |
-| **Database & Tools** | <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,docker,git,github,postman,vscode" /> |
+| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,tailwind,figma" alt="Frontend Technologies" /> |
+| **Mobile Development** | <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" /> |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,ts,js" alt="Backend Technologies" /> |
+| **Databases & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,docker,git,github,postman,vscode" alt="Databases and DevOps Tools" /> |
 
 </div>
 
----
+<br>
 
+---
 
 ## 🔥 Contribution Streak
 
 <div align="center">
-
   <img
     src="https://streak-stats.demolab.com?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117&timezone=Africa%2FAddis_Ababa"
     alt="GitHub Contribution Streak"
   />
-
 </div>
 
 ---
