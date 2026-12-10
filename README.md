@@ -68,21 +68,6 @@ A Flutter-based recycling platform combining Clean Architecture and AI-assisted 
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=tsionbantegize16&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    alt="GitHub Statistics"
-  />
-
-  <img height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tsionbantegize16&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages"
-  />
-
-</div>
 
 ## 🔥 Contribution Streak
 
@@ -91,17 +76,6 @@ A Flutter-based recycling platform combining Clean Architecture and AI-assisted 
   <img
     src="https://streak-stats.demolab.com?user=tsionbantegize16&theme=tokyonight&hide_border=true&background=0D1117&timezone=Africa%2FAddis_Ababa"
     alt="GitHub Contribution Streak"
-  />
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=tsionbantegize16&theme=tokyo-night&hide_border=true&area=true"
-    alt="GitHub Contribution Activity"
   />
 
 </div>
